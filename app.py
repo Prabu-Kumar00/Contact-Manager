@@ -36,9 +36,10 @@ def home():
 
     return f"""
     <html>
-    <head><title>Contact Manager</title></head>
+    <head><title>Contact Manager - Version 2</title></head>
     <body style="font-family:Arial; margin:40px">
-      <h1>Contact Manager</h1>
+      <h1>Contact Manager - Version 2</h1>
+      <p>Welcome! Add, search, or delete a contact below.</p>
       <form method="post">
         <input name="name" placeholder="Name" required>
         <input name="phone" placeholder="Phone" required>
